@@ -1,0 +1,64 @@
+{
+  "group-list": [
+    "default"
+  ],
+  "collision-matrix": [
+    [
+      true
+    ]
+  ],
+  "excluded-modules": [
+    "3D",
+    "3D Primitive",
+    "3D Physics/cannon.js",
+    "3D Physics/Builtin",
+    "3D Particle",
+    "Collider",
+    "DragonBones",
+    "EditBox",
+    "Geom Utils",
+    "Intersection",
+    "Mesh",
+    "MotionStreak",
+    "Native Socket",
+    "PageView",
+    "PageViewIndicator",
+    "Physics",
+    "RichText",
+    "SafeArea",
+    "Slider",
+    "Spine Skeleton",
+    "StudioComponent",
+    "TiledMap",
+    "Toggle",
+    "VideoPlayer",
+    "WebView"
+  ],
+  "design-resolution-width": 720,
+  "design-resolution-height": 1280,
+  "fit-width": true,
+  "fit-height": false,
+  "use-project-simulator-setting": false,
+  "simulator-orientation": false,
+  "use-customize-simulator": true,
+  "simulator-resolution": {
+    "width": 720,
+    "height": 1280
+  },
+  "clear-simulator-cache": true,
+  "facebook": {
+    "enable": false,
+    "appID": "",
+    "live": {
+      "enable": false
+    },
+    "audience": {
+      "enable": false
+    }
+  },
+  "last-module-event-record-time": 1797269765465,
+  "start-scene": "2d2f792f-a40c-49bb-a189-ed176a246e49",
+  "migrate-history": [
+    "cloud-function"
+  ]
+}

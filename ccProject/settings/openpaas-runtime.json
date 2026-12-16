@@ -1,0 +1,30 @@
+{
+  "appid": "2132530126573797378",
+  "package": "com.sud.cocos",
+  "versionName": "0.0.1",
+  "versionCode": "1",
+  "deviceOrientation": "portrait",
+  "networkTimeout": {
+    "XMLHttpRequest": "6000",
+    "Websocket": "6000",
+    "uploadFile": "6000",
+    "downloadFile": "6000"
+  },
+  "encryptKey": "00112233445566778899aabbccddeeff",
+  "privatePemPath": "/Users/steven/Documents/minigame/game3/tools/package-private-keys/2132530126573797378/package_1_bf7987a19c38.key",
+  "context": "{\"game_info\":{\"code_version\":\"1\",\"public_key_hash\":\"36e17492b3d40639458511cfad7880d35a4d312a0945e3fba7486e64278d0301\",\"existing_package\":[],\"package_private_key\":\"359f0d6a57448bbf42c655ec2028f4b8e7910fbd31dd8d73917908c21ad7da4b\"},\"plugin_info\":[]}",
+  "contextSignature": "eyazbbDobbWWuziCkUk74vSNcqtGLQH86WH1eQGuhT2sMB8cvaP1gqKXUh7/Gq6gpEDW8mS1ben2/MTH8GYuBA==",
+  "contextOrderedJson": "{\"game_info\":{\"code_version\":\"1\",\"existing_package\":[],\"package_private_key\":\"359f0d6a57448bbf42c655ec2028f4b8e7910fbd31dd8d73917908c21ad7da4b\",\"public_key_hash\":\"36e17492b3d40639458511cfad7880d35a4d312a0945e3fba7486e64278d0301\"},\"plugin_info\":[]}",
+  "contextSignatureVersion": "0",
+  "publicKey": "56a6329cde47934e4225b3e944f83e4c52aaca10ec29086826b7232982c94a67",
+  "packageId": "",
+  "codeVersion": "1",
+  "accessToken": "eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiI5NGE1N2I5MTdhMjY0Yjc4OWM3ZWY1YjNhZWUwMzg0NCIsInN1YiI6InB1cVNPVE1xeHNtREE3SGt6OEcrWThib2lIWEpjVzdIRmJyK2RWZyt3MHM9IiwiaXNzIjoidnRlaTBDVm5LUzBOdnpRRTlZUXY4Nm5DSi80OUw4SCtjSnZuT1J2eGp1VT0iLCJpYXQiOjE3OTYxMzAzNjksImV4cCI6MTc5ODcyMjM2OSwic3NvSWQiOiJ6UzRMTWxhZFBJMDBnOUszdEorQWVwUHlQY2dVNW9hVFc5c3NNQTR2UGluSC9WZHNMSStFRUpOc3kzeVU3ME1jIiwidWlkIjoiODZ6V0lqRjNEamlaWTVlKzEvdUZPOGZkMlVIR3VxQjNMcDJVRnplMFNsQT0iLCJiaXpJZCI6InZINCsyVzc2MTJHekNsVDdCZjVuTm5PYjdCN2paZzN2dDZObVdsc0hKbHZIL1Zkc0xJK0VFSk5zeTN5VTcwTWMiLCJzaWQiOiJlMG9uVUh4a3liUWhmRzF1bnBEMXFRPT0ifQ.k7PPXYsSCISL2pWw3h-URFp6N7R2D7LevBAMCMwkd8po5FbuEuaLpHYNDTkz_6QpGkEn57vvwEsMRu9lmnPzgw",
+  "uploadEnv": "prod",
+  "uploadBaseUrl": "",
+  "remoteUrl": "",
+  "startSceneAssetBundle": false,
+  "autoBuildWithOtherPlatforms": true,
+  "gameId": "2132530126573797378",
+  "gameName": "com.sud.cocos"
+}

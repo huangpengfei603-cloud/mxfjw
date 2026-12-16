@@ -1,0 +1,37 @@
+# Cocos Creator
+library/
+local/
+temp/
+build/
+profiles/
+creator.d.ts
+jsconfig.json
+
+
+
+
+
+# Node.js
+/node_modules/
+
+# IDE
+/.idea/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 敏感信息
+.env
+.env.*
+!.env.example
+
+# 安装包
+*.apk
+*.ipa
+*.aab
+
+# 日志
+*.log
+docs/素材资源
+docs/截图

@@ -1,0 +1,76 @@
+{
+  "title": "msfjw",
+  "packageName": "com.expresssort.game",
+  "startScene": "2d2f792f-a40c-49bb-a189-ed176a246e49",
+  "excludeScenes": [],
+  "orientation": {
+    "landscapeLeft": false,
+    "landscapeRight": false,
+    "portrait": true,
+    "upsideDown": false
+  },
+  "webOrientation": "portrait",
+  "inlineSpriteFrames": true,
+  "inlineSpriteFrames_native": true,
+  "mainCompressionType": "default",
+  "mainIsRemote": false,
+  "optimizeHotUpdate": false,
+  "md5Cache": false,
+  "nativeMd5Cache": true,
+  "encryptJs": true,
+  "xxteaKey": "express-sort-2026",
+  "zipCompressJs": true,
+  "fb-instant-games": {},
+  "android": {
+    "REMOTE_SERVER_ROOT": "",
+    "packageName": "com.expresssort.game"
+  },
+  "ios": {
+    "REMOTE_SERVER_ROOT": "",
+    "ios_enable_jit": true,
+    "packageName": "com.expresssort.game"
+  },
+  "mac": {
+    "REMOTE_SERVER_ROOT": "",
+    "height": 1280,
+    "packageName": "com.expresssort.game",
+    "width": 720
+  },
+  "win32": {
+    "REMOTE_SERVER_ROOT": "",
+    "height": 1280,
+    "width": 720
+  },
+  "wechatgame": {
+    "REMOTE_SERVER_ROOT": "",
+    "appid": "wx6ac3f5090a6b99c5",
+    "orientation": "portrait",
+    "separate_engine": false,
+    "subContext": ""
+  },
+  "bytedance": {
+    "REMOTE_SERVER_ROOT": "",
+    "appid": "tt0000000000000000",
+    "orientation": "portrait",
+    "separate_engine": false,
+    "subContext": ""
+  },
+  "platform": "wechatgame",
+  "buildPath": "./build",
+  "android-instant": {
+    "packageName": "org.cocos2d.demo",
+    "REMOTE_SERVER_ROOT": "",
+    "pathPattern": "",
+    "scheme": "https",
+    "host": "",
+    "skipRecord": false,
+    "recordPath": ""
+  },
+  "harmonyos-next": {
+    "packageName": "org.cocos2d.demo",
+    "REMOTE_SERVER_ROOT": "",
+    "jsEngine": "JSVM"
+  },
+  "appBundle": false,
+  "agreements": {}
+}
